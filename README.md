@@ -1,4 +1,21 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Owner-Tracker
+
+Next.js portfolio tracker (SQLite + Yahoo Finance). Bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+## Recreate with Google Gemini
+
+Copy [GEMINI_RECREATE.md](./GEMINI_RECREATE.md) into Gemini for a full spec to rebuild this app from scratch (read-only until you say “start building phase 1”).
+
+## Tests
+
+```bash
+npm run test:fiscal-dividend   # FY dividend policy (≤1 final per FY)
+npm run test:fx                # FX / fiscal currency conversions
+npm run test:currency          # Mixed-currency weights and HKD aggregates
+npm run test:dividend          # Legacy dividend calculation helpers
+```
+
+See [docs/CURRENCY_CONVERSION.md](./docs/CURRENCY_CONVERSION.md) and [docs/FISCAL_DIVIDEND_POLICY.md](./docs/FISCAL_DIVIDEND_POLICY.md).
 
 ## Getting Started
 
